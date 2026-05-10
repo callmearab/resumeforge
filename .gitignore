@@ -1,0 +1,30 @@
+# ── OS files ─────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE / Editor ──────────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ── PHP ───────────────────────────────────────────────────────
+*.log
+*.cache
+
+# ── Sensitive config — never commit your real credentials ────
+# config.php is included but with empty password (XAMPP default)
+# If you add real credentials, add config.php here:
+# config.php
+
+# ── Node (if you ever add build tools) ───────────────────────
+node_modules/
+npm-debug.log*
+
+# ── Composer ─────────────────────────────────────────────────
+vendor/
+
+# ── Exported resumes ─────────────────────────────────────────
+exports/
+*.pdf
